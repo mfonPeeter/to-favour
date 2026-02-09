@@ -175,23 +175,18 @@ export default function ValentineProposal() {
 
             {/* Celebration Text */}
             <div className="text-center space-y-4">
-              <h2 className="text-4xl font-bold bg-gradient-to-r from-yellow-500 via-red-500 to-pink-500 bg-clip-text text-transparent animate-bounce">
-                Yaaaaaaayyyyyyy! 🎉
-              </h2>
               <p className="text-lg text-gray-700 font-light">
-                Let's celebrate this special moment together
+                Our third valentine together (and counting 😏). You make every
+                new one better just by being in it. Same time next year? 🫠
               </p>
             </div>
 
             {/* WhatsApp Button */}
             <button
               onClick={handleWhatsApp}
-              className="w-full py-4 bg-gradient-to-r from-green-400 to-green-500 text-white font-bold rounded-full hover:shadow-xl hover:scale-105 transition-all duration-300 text-lg flex items-center cursor-pointer justify-center gap-2 animate-slideUp"
+              className="w-full py-4 bg-gradient-to-r from-red-400 to-red-500 text-white font-bold rounded-full hover:shadow-xl hover:scale-105 transition-all duration-300 text-lg flex items-center cursor-pointer justify-center gap-2 animate-slideUp"
             >
-              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378c-1.567.897-2.613 2.268-2.613 3.785 0 1.059.332 2.063.967 2.972L2.05 19.07a.75.75 0 00.933.933l3.944-1.267c1.156.667 2.479 1.023 3.916 1.023h.003c5.339 0 9.682-4.344 9.682-9.682 0-2.59-.994-5.028-2.8-6.844-1.805-1.815-4.204-2.814-6.746-2.814" />
-              </svg>
-              Give it a click 😊
+              Click me ❤️
             </button>
 
             {/* Heart Footer */}
